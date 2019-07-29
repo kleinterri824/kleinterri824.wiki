@@ -18,7 +18,7 @@
 <p>Lunch Specials</p>
 <p><a href="https://justpaste.it/img/13e570d2ba5ffbeb42a07bfc154c1dd0.jpg"><img src="https://justpaste.it/img/small/13e570d2ba5ffbeb42a07bfc154c1dd0.jpg" border="0" alt="1502162981.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
 <ul>
-<li><br /><a href="http://www.joyofhunansanbruno.com/"><strong><span style="color: blue;">Joy of Hunan</span></strong></a></li>
+<li><a href="http://www.joyofhunansanbruno.com/"><strong><span style="color: blue;">Joy of Hunan</span></strong></a></li>
 <li><a href="http://www.joyofhunansanbruno.com/"><strong><span style="color: blue;">Joy of Hunan Restaurant</span></strong></a></li>
 </ul>
 <ol>
